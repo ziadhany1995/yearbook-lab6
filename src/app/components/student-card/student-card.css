@@ -1,0 +1,27 @@
+.card {
+  position: relative;
+  padding: 25px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  background: white;
+  text-align: center;
+}
+
+.heart {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: white;
+  border: none;
+  font-size: 28px;
+  color: gray;
+  cursor: pointer;
+}
+
+.heart.saved {
+  color: red;
+}
+
+.avatar {
+  font-size: 60px;
+}

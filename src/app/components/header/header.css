@@ -1,0 +1,16 @@
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #b71c1c;
+  color: white;
+  padding: 15px 30px;
+}
+
+span {
+  background: white;
+  color: #b71c1c;
+  padding: 10px 15px;
+  border-radius: 20px;
+  font-weight: bold;
+}

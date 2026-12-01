@@ -1,0 +1,11 @@
+<div class="card">
+  <button class="heart"
+    (click)="toggle($event)"
+    [class.saved]="saved.isSaved(student().id)">
+    {{ saved.isSaved(student().id) ? '♥' : '♡' }}
+  </button>
+
+  <div class="avatar">👤</div>
+  <h3>{{ student().name }}</h3>
+  <p>{{ student().faculty }}</p>
+</div>
